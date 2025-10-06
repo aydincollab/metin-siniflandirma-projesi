@@ -1,0 +1,1 @@
+# metin-siniflandirma-projesi
